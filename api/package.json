@@ -1,0 +1,17 @@
+{
+  "name": "field-collector-api",
+  "version": "1.0.0",
+  "description": "Survey collection API for offline-first field data app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
